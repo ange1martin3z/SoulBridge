@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/logo.png" width="96" alt="SoulBridge">
+
 # SoulBridge
 
 **Automated Soulseek bridge for Radarr & Sonarr — season packs, audio-language ranking, and crash-safe `ManualImport`.**
