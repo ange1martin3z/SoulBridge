@@ -4,7 +4,7 @@
 
 # SoulBridge
 
-**Automated Soulseek bridge for Radarr & Sonarr — season packs, audio-language ranking, and crash-safe `ManualImport`.**
+**Automated Soulseek bridge for Radarr & Sonarr: season packs, audio-language ranking, and crash-safe `ManualImport`.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Tests](https://github.com/ange1martin3z/SoulBridge/actions/workflows/tests.yml/badge.svg)](https://github.com/ange1martin3z/SoulBridge/actions/workflows/tests.yml)
@@ -21,10 +21,10 @@
 
 ## Why SoulBridge?
 
-Sometimes what you are looking for turns up faster on Soulseek than on any tracker—and unlike BitTorrent, Soulseek uses direct peer-to-peer connections rather than public swarms where automated copyright bots harvest IPs en masse. In practice, the risk of an ISP notice is drastically lower than with public torrents.
+Sometimes what you are looking for turns up faster on Soulseek than on any tracker, and unlike BitTorrent, Soulseek uses direct peer-to-peer connections rather than public swarms where automated copyright bots harvest IPs en masse. In practice, the risk of an ISP notice is drastically lower than with public torrents.
 
 > [!NOTE]
-> Soulseek is not 100% anonymous: your IP is still visible to the peer you connect to. If you need full anonymity, use a VPN—exactly as you would with BitTorrent.
+> Soulseek is not 100% anonymous: your IP is still visible to the peer you connect to. If you need full anonymity, use a VPN, just as you would with BitTorrent.
 
 SoulBridge automates the tedious part: searching, scoring by audio language, queuing, waiting for full season packs, and handing completed files to Radarr/Sonarr.
 
@@ -48,7 +48,7 @@ flowchart LR
 | **Closed-Default Safety** | Does nothing until you opt in with `TAG_OPT_IN` (default `soulseek`) and/or `ALLOWLIST_IDS` (`movie:<id>`, `episode:<id>`, `season:<sid>:<num>`, `series:<sid>`). |
 | **Dry-Run & `--explain` CLI** | Read-only diagnostic mode (`python3 bridge.py --explain`) shows every accepted/rejected file reason (`locked`, `no free upload slot`, `queue too long`, `bad word`, `size out of range`) without queuing anything. |
 | **Crash-Safe & Fail-Closed** | Persists `enqueuing` state before `POST`, adopts existing transfers after timeouts, protects corrupt `state.json`, respects `SEARCHES_PER_HOUR`, and blocks downloads if disk space fails `MIN_FREE_GB` or cannot be verified. |
-| **Zero Dependencies** | Pure Python 3.8+ standard library — runs identically in Docker or natively on **Windows, macOS, and Linux**. |
+| **Zero Dependencies** | Pure Python 3.8+ standard library, running identically in Docker or natively on **Windows, macOS, and Linux**. |
 
 ---
 
@@ -63,7 +63,7 @@ flowchart LR
 
 ## Quick Start
 
-### Option A — Docker Compose (Recommended)
+### Option A: Docker Compose (Recommended)
 
 ```bash
 git clone https://github.com/ange1martin3z/SoulBridge.git
@@ -73,7 +73,7 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-### Option B — Native Python (Windows / macOS / Linux)
+### Option B: Native Python (Windows / macOS / Linux)
 
 No `pip install` required:
 
@@ -91,7 +91,7 @@ python3 bridge.py
 
 ## Diagnostic Mode (`--explain`)
 
-Preview exactly how SoulBridge scores and filters results before downloading anything—like having a detective tell you *"skip this one, the peer's upload queue is longer than Monday morning rush hour"*:
+Preview exactly how SoulBridge scores and filters results before downloading anything, like having a detective tell you *"skip this one, the peer's upload queue is longer than Monday morning rush hour"*:
 
 ```bash
 docker exec -e ALLOWLIST_IDS=movie:5 -e TAG_OPT_IN= soulbridge python3 bridge.py --explain
@@ -156,7 +156,7 @@ Not able to donate? You can still help a lot by:
 
 * ⭐ Starring the repository
 * 🐛 Opening an [Issue](https://github.com/ange1martin3z/SoulBridge/issues) to report a bug or request a feature
-* 🔧 Sending a [Pull Request](https://github.com/ange1martin3z/SoulBridge/pulls) — contributions are welcome
+* 🔧 Sending a [Pull Request](https://github.com/ange1martin3z/SoulBridge/pulls) (contributions are welcome)
 * 📣 Sharing it with anyone running an `*arr` stack
 
 ## License
