@@ -1,0 +1,21 @@
+services:
+  soulbridge:
+    build: .
+    image: soulbridge:latest
+    container_name: soulbridge
+    user: "${PUID:-1000}:${PGID:-1000}"
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=${TZ:-UTC}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+    # If Radarr, Sonarr, and slskd are in an external Docker network, uncomment:
+    # networks:
+    #   - arr-net
+
+# networks:
+#   arr-net:
+#     external: true

@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+data/
+state*.json*
+heartbeat
+PAUSE
+__pycache__/
+*.pyc
+*.bak*
+.DS_Store
