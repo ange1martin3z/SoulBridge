@@ -148,7 +148,7 @@ python3 -m unittest test_bridge -v
 
 ## Support the Project
 
-SoulBridge is free and open source. If it saves you time, you can support ongoing development via [GitHub Sponsors](https://github.com/sponsors/ange1martin3z) (0% platform fees) or [Buy Me a Coffee](https://buymeacoffee.com/ange1martin3z).
+SoulBridge is free and open source. If it saves you time, you can support ongoing development via [GitHub Sponsors](https://github.com/sponsors/ange1martin3z) or [Buy Me a Coffee](https://buymeacoffee.com/ange1martin3z).
 
 Not able to donate? You can still help a lot by:
 
