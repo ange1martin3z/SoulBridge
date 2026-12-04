@@ -19,7 +19,10 @@
 
 ## Why SoulBridge?
 
-Sometimes what you are looking for turns up faster on Soulseek than on any tracker—and unlike BitTorrent, Soulseek uses direct peer-to-peer connections rather than public swarms where automated copyright bots harvest IPs en masse. In practice, the risk of an ISP notice is drastically lower (though to be clear, it is **not** 100% anonymous—use a VPN if you need full anonymity).
+Sometimes what you are looking for turns up faster on Soulseek than on any tracker—and unlike BitTorrent, Soulseek uses direct peer-to-peer connections rather than public swarms where automated copyright bots harvest IPs en masse. In practice, the risk of an ISP notice is drastically lower than with public torrents.
+
+> [!NOTE]
+> Soulseek is not 100% anonymous: your IP is still visible to the peer you connect to. If you need full anonymity, use a VPN—exactly as you would with BitTorrent.
 
 SoulBridge automates the tedious part: searching, scoring by audio language, queuing, waiting for full season packs, and handing completed files to Radarr/Sonarr.
 
@@ -145,7 +148,14 @@ python3 -m unittest test_bridge -v
 
 ## Support the Project
 
-SoulBridge is free and open source. If it saves you time, you can support ongoing development via **[GitHub Sponsors](https://github.com/sponsors/ange1martin3z)** (0% platform fees) or **[Buy Me a Coffee](https://buymeacoffee.com/ange1martin3z)**—or simply drop a ⭐ on the repository and share it with anyone running an `*arr` stack.
+SoulBridge is free and open source. If it saves you time, you can support ongoing development via [GitHub Sponsors](https://github.com/sponsors/ange1martin3z) (0% platform fees) or [Buy Me a Coffee](https://buymeacoffee.com/ange1martin3z).
+
+Not able to donate? You can still help a lot by:
+
+* ⭐ Starring the repository
+* 🐛 Opening an [Issue](https://github.com/ange1martin3z/SoulBridge/issues) to report a bug or request a feature
+* 🔧 Sending a [Pull Request](https://github.com/ange1martin3z/SoulBridge/pulls) — contributions are welcome
+* 📣 Sharing it with anyone running an `*arr` stack
 
 ## License
 
